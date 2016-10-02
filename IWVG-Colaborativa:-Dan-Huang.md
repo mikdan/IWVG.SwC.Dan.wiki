@@ -5,7 +5,8 @@ En la actualidad, el proyecto consta de cuatro clases:
 * User, almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
 * DecimalCollection, maneja una colección de valores decimales de tipo double
 * Fraction, maneja fracciones matemáticas
-## Los Programadores
+## Programadores
+
 Para mejorar el proyecto, se implementado por los siguientes programadores:
 * Jorge Cárnadas
 * Alan Mark
