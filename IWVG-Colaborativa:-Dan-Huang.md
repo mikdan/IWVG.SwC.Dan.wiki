@@ -23,3 +23,11 @@ Los siguientes seis features son los requisitos para mejorar el proyecto:
 * Feature#04: Implementar un método isPropia en la clase Fracción, si es propia devuelve verdadero si no es devuelve falso.
 * Feature#05: Incluir un método esEquivalente en la clase Fracción. comprobar si dos fracciones son equivalentes o no.
 * Feature#06: Crear un método resta en la clase fracción.
+
+### Comits
+para que se organiza mejor en el proyecto, se propone una nomenclatura estándarizada #C:NombreClase.NombreMetodo
+
+### Ramas
+cada programador deberá crear una rama local con la cual realizará la modificación. Dicha rama saldrá desde develop y será la siguiente nomenclatura FeatureXXNombreProgramador
+ 
+
