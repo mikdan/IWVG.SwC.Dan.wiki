@@ -5,13 +5,17 @@ En la actualidad, el proyecto consta de cuatro clases:
 * User, almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
 * DecimalCollection, maneja una colección de valores decimales de tipo double
 * Fraction, maneja fracciones matemáticas
-## Programadores
+
+
+###  Programadores
 
 Para mejorar el proyecto, se implementado por los siguientes programadores:
 * Jorge Cárnadas
 * Alan Mark
 * Alberto Bricio
-## Las mejoras para implementar
+
+###  Las mejoras para implementar
+
 Los siguientes seis features son los requisitos para mejorar el proyecto:
 * Feature#01: Aumentar una coordenada en la clase Point donde se realiza dos dimensiones de coordenada. se puede añadir una coordenada z, las variables pueden ser: private int x, y, z;
 * Feature#02: Implementar el método en la clase User para que devuelve el nombre completo en mayúsculas.
